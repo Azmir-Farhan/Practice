@@ -1,0 +1,76 @@
+
+# ==========================================
+# PROJECT: STUDENT PROFILE SYSTEM
+# TOPIC: VARIABLES AND DATA TYPES
+# LANGUAGE: PYTHON
+# ==========================================
+
+# 1. String Variables
+student_name = "Azmir"
+university = "University of Karachi"
+department = "UBIT"
+degree = "BSCS"
+country = "Pakistan"
+
+# 2. Integer Variables
+age = 20
+semester = 3
+total_courses = 6
+
+# 3. Float Variables
+gpa = 3.60
+attendance = 92.5
+
+# 4. Boolean Variables
+is_enrolled = True
+is_graduated = False
+
+# 5. Variable Reassignment
+gpa = 3.70
+
+# 6. Arithmetic Operations
+next_semester = semester + 1
+age_after_five_years = age + 5
+
+# 7. Display Student Profile
+print("=" * 40)
+print("       STUDENT PROFILE SYSTEM")
+print("=" * 40)
+
+print("\nPERSONAL INFORMATION")
+print("-" * 40)
+
+print("Student Name:", student_name)
+print("Age:", age)
+print("Country:", country)
+
+print("\nACADEMIC INFORMATION")
+print("-" * 40)
+
+print("University:", university)
+print("Department:", department)
+print("Degree:", degree)
+print("Semester:", semester)
+print("GPA:", gpa)
+print("Attendance:", attendance, "%")
+print("Total Courses:", total_courses)
+
+print("\nACADEMIC STATUS")
+print("-" * 40)
+
+print("Currently Enrolled:", is_enrolled)
+print("Graduated:", is_graduated)
+print("Next Semester:", next_semester)
+print("Age After Five Years:", age_after_five_years)
+
+print("\nDATA TYPES")
+print("-" * 40)
+
+print("Name:", type(student_name))
+print("Age:", type(age))
+print("GPA:", type(gpa))
+print("Enrollment:", type(is_enrolled))
+
+print("\n" + "=" * 40)
+print("     PROFILE GENERATED SUCCESSFULLY")
+print("=" * 40)
